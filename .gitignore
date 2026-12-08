@@ -1,0 +1,10 @@
+# Python / local environment
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+
+# Model files larger than GitHub's 100 MB limit (use Git LFS or share separately)
+saved_models/english_random_forest.joblib
+saved_models/russian_random_forest.joblib
+saved_models/all_trained_models.joblib

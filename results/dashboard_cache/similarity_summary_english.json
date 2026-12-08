@@ -1,0 +1,15 @@
+{
+  "sample_size": 3000,
+  "pairs": 4498500,
+  "mean_all": 0.015680547322205113,
+  "median_all": 0.01086229210095287,
+  "mean_same_sentiment": 0.016019100889687454,
+  "mean_different_sentiment": 0.014952154915495293,
+  "share_zero": 0.3008969656552184,
+  "share_above_0_5": 2.000666888962988e-06,
+  "per_class": {
+    "Negative": 0.019613793787405593,
+    "Neutral": 0.01763871971642464,
+    "Positive": 0.015954261607281344
+  }
+}

@@ -1,0 +1,81 @@
+MISSING INFORMATION CHECKLIST
+Final_Multilingual_Text_Analytics_Report.docx / .pdf
+=====================================================================
+
+Fill in the items below before submission. Placeholders in the report are written in
+[square brackets]. Nothing in this list was invented in the report.
+
+A. STUDENT AND COURSE DETAILS  (cover page)
+---------------------------------------------------------------------
+[ ] University / institution name          -> "[UNIVERSITY / INSTITUTION NAME]"
+[ ] Department / faculty name              -> "[Department / Faculty Name]"
+[ ] Course name and code                   -> "[Course Name and Code]"
+[ ] Group number                           -> "Group Number: [To be provided]"
+[ ] Student names (2 rows)                 -> "[Student 1]", "[Student 2]"
+[ ] Roll numbers                           -> "[To be provided]"
+[ ] Section                                -> "[Section]"
+[ ] Instructor name                        -> "Submitted to: [Instructor Name]"
+[ ] Submission date                        -> "Submission Date: [DD Month YYYY]"
+[ ] Optional: university logo (cover page)
+[ ] Add rows to the student table if the group has more than two members.
+
+After editing, right-click the Table of Contents in Word and choose
+"Update Field" -> "Update entire table" if page numbers change.
+
+B. DATA SOURCE DETAILS NOT RECORDED IN THE PROJECT FILES
+---------------------------------------------------------------------
+[ ] English dataset: exact download URL and download date.
+    The report identifies the file (from its content) as the first 30,000 reviews of the
+    Amazon "Clothing, Shoes and Jewelry" 5-core file of the 2014 UCSD release
+    (https://cseweb.ucsd.edu/~jmcauley/datasets/amazon/links.html). Evidence: product IDs
+    start at 0000031887 and are alphabetically ordered, every product has >= 5 reviews,
+    dates 2003-03-29 to 2014-07-21. PLEASE CONFIRM this matches where the file was
+    downloaded from (e.g. directly from UCSD, or a Kaggle/Hugging Face copy). If it came
+    from a different copy, update Section 3.1 and the McAuley (n.d.) reference.
+[ ] English dataset: how the CSV with columns review_id ... product_id and the lowercase
+    sentiment column was produced from the original JSON (not documented in the project).
+[ ] Russian dataset: download date (source: https://github.com/sismetanin/rureviews).
+[ ] Both datasets: replace "[access date]" in the two dataset references (Section 8).
+[ ] Licence terms: check the licence statements on the dataset pages before
+    redistributing the data (the report only says they are distributed for research).
+
+C. PROJECT OUTPUTS THAT ARE MISSING FROM THE PROJECT FOLDER
+---------------------------------------------------------------------
+[ ] Text-cleaning code. test_m_proj.ipynb contains only the 2 data-loading cells.
+    The code that produced the cleaned_text column is absent. The report documents a
+    reconstruction (dashboard/mta/core/preprocessing.py) that reproduces the stored
+    cleaned_text for 99.97% (EN) / 99.98% (RU) of rows. If the original code exists
+    elsewhere, add it to the project and to Section 6.4.
+[ ] Train/test split, TF-IDF fitting and model-training code. Absent from the project.
+    The report establishes the procedure by exact reproduction (stratified 80/20,
+    random_state=42; all 40 stored metrics reproduced; TF-IDF vocabulary/IDF reproduced
+    from the training split only) and shows the configuration stored in the saved
+    .joblib files instead of training code.
+[ ] Model-saving code (joblib.dump) and the code that wrote results/model_comparison.csv,
+    results/best_models.csv, reports/final_model_results.xlsx and
+    saved_models/all_trained_models.joblib. Absent from the project.
+[ ] Original EDA figures. The figures/ folder is empty; all charts in the report were
+    regenerated from the project data.
+[ ] Confusion matrices / predictions from the original training run were not saved.
+    They were regenerated from the saved models (results/dashboard_cache/), and the
+    resulting metrics match model_comparison.csv exactly.
+[ ] Source-code repository URL (if the project is on GitHub/GitLab). None is recorded;
+    Section 6.5 refers to the local project folder.
+
+D. METHODOLOGICAL GAP (cannot be fixed without permission to retrain)
+---------------------------------------------------------------------
+[ ] No separate final test set. The single 20% hold-out set was used both for model
+    selection and for reporting, so all results are labelled VALIDATION (hold-out)
+    performance and no final test performance is reported. A proper
+    train/validation/test split (or nested cross-validation) would require retraining the
+    models; this was not done to keep the existing methodology. Decide with your
+    instructor whether this is acceptable or whether the models should be retrained.
+
+E. OPTIONAL CHECKS
+---------------------------------------------------------------------
+[ ] Translations of Russian reviews in Tables 4, 12, 21 and 22 were written for the
+    reader's convenience; ask a Russian speaker in the team to review them.
+[ ] References: all DOIs/URLs were checked to exist; confirm your instructor's required
+    citation style is APA 7th edition.
+[ ] Screenshots (Section 5.10) were captured from the running dashboard on 29 Nov 2026;
+    retake them if the dashboard is changed before submission.

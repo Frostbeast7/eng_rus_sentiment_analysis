@@ -1,0 +1,105 @@
+{
+  "created": "2026-11-28T20:06:00",
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": "sentiment"
+  },
+  "languages": {
+    "English": {
+      "holdout_size": 5998,
+      "dataset_size": 29989,
+      "train_size": 23991,
+      "holdout_class_counts": {
+        "Positive": 4907,
+        "Neutral": 569,
+        "Negative": 522
+      },
+      "models": {
+        "naive_bayes": {
+          "load_seconds": 1.79,
+          "supports_proba": true,
+          "classifier": "MultinomialNB"
+        },
+        "logistic_regression": {
+          "load_seconds": 1.83,
+          "supports_proba": true,
+          "classifier": "LogisticRegression"
+        },
+        "svm": {
+          "load_seconds": 1.69,
+          "supports_proba": false,
+          "classifier": "LinearSVC"
+        },
+        "random_forest": {
+          "load_seconds": 2.68,
+          "supports_proba": true,
+          "classifier": "RandomForestClassifier"
+        }
+      },
+      "vectorizer": {
+        "type": "TfidfVectorizer",
+        "vocabulary_size": 20000,
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": 20000,
+        "min_df": 2,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true
+      }
+    },
+    "Russian": {
+      "holdout_size": 17224,
+      "dataset_size": 86119,
+      "train_size": 68895,
+      "holdout_class_counts": {
+        "Positive": 5769,
+        "Negative": 5761,
+        "Neutral": 5694
+      },
+      "models": {
+        "naive_bayes": {
+          "load_seconds": 1.97,
+          "supports_proba": true,
+          "classifier": "MultinomialNB"
+        },
+        "logistic_regression": {
+          "load_seconds": 1.75,
+          "supports_proba": true,
+          "classifier": "LogisticRegression"
+        },
+        "svm": {
+          "load_seconds": 1.86,
+          "supports_proba": false,
+          "classifier": "LinearSVC"
+        },
+        "random_forest": {
+          "load_seconds": 3.78,
+          "supports_proba": true,
+          "classifier": "RandomForestClassifier"
+        }
+      },
+      "vectorizer": {
+        "type": "TfidfVectorizer",
+        "vocabulary_size": 20000,
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": 20000,
+        "min_df": 2,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true
+      }
+    }
+  },
+  "models_missing": [],
+  "verification": {
+    "max_abs_diff": 5.551115123125783e-17,
+    "matches_stored_results": true
+  }
+}

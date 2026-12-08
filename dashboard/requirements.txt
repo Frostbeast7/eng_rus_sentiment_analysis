@@ -1,0 +1,9 @@
+# Versions verified with this project (Python 3.10, Windows 11).
+# scikit-learn must match the version used to save the .joblib models (1.2.2).
+PySide6>=6.5
+matplotlib>=3.7
+pandas>=2.0
+numpy>=1.24,<2
+scikit-learn==1.2.2
+joblib>=1.2
+nltk>=3.8
